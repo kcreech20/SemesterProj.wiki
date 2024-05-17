@@ -1,1 +1,1 @@
-Welcome to the SemesterProj wiki!
+Welcome to my mobile application semester long project!
